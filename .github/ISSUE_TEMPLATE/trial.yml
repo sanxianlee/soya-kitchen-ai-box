@@ -1,0 +1,39 @@
+name: 申请方案评估 / Request an evaluation
+description: 申请明厨亮灶方案评估、盒子试点和演示。请不要在这里留手机号，我们会通过 GitHub 回复联系方式。
+title: "[评估申请] 单位名称 - 点位数量"
+labels: ["trial"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: 单位 / 公司
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 客户类型
+      options: [学校食堂, 团餐企业, 中央厨房, 连锁餐饮, 监管平台, 其他]
+    validations:
+      required: true
+  - type: input
+    id: sites
+    attributes:
+      label: 点位数量
+  - type: input
+    id: cams
+    attributes:
+      label: 摄像头数量（路）
+  - type: input
+    id: scene
+    attributes:
+      label: 想管的场景
+      placeholder: 着装 / 吸烟 / 玩手机 / 鼠患 / 区域进出 ...
+  - type: input
+    id: platform
+    attributes:
+      label: 已有的监管平台或系统（选填）
+  - type: textarea
+    id: note
+    attributes:
+      label: 其他需求
